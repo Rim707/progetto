@@ -16,7 +16,7 @@ src/main.c: il punto di ingresso del programma che unisce e inizializza tutti i 
 
 ## classificazione degli eventi
 sotto viene mostrato un esempio di come viene strutturato il file di report ed i relativi log generati da alfred:
-
+```text
 [2026-05-27 07:25:58] AGGIUNTA CARTELLA: cartella_test 
 [2026-05-27 07:26:06] AGGIUNTO FILE: file_prova.txt 
 [2026-05-27 07:26:11] RIMOSSO FILE: file_prova.txt 
@@ -26,7 +26,7 @@ sotto viene mostrato un esempio di come viene strutturato il file di report ed i
 [2026-05-27 07:27:17] AGGIUNTA CARTELLA: dest 
 [2026-05-27 07:27:24] SPOSTATO: nuovo_nome nuovo_nome 
 [2026-05-27 07:27:40] RELOCATO: test.txt segreto.txt
-
+```
 ## sequenza di test rapido
 per verificare subito il funzionamento, apri un secondo terminale, entra nella cartella monitorata con il comando cd /tmp e digita questa sequenza:
 
